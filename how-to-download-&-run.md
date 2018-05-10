@@ -48,7 +48,7 @@ Recreating the derby database using ij tool:
 				values('Abdelrahman_90', '1234', 10000, 'Abdelrahman', 'Abdelrazek', 'abdelrahman@gmail.com');
 
 
-====================================================================================
+=============================================
 
 Start Bank(s) Server(s):
 =======================
@@ -57,7 +57,7 @@ Start Bank(s) Server(s):
 
 2.Follow the instructions (Enter Bank name, port, other banks servers IPs, Ports and Names)
 
-=====================================================================================
+==============================================
 
 Start Client:
 =============
